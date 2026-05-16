@@ -1,0 +1,6 @@
+{
+  "name": "omri/math",
+  "version": "1.0.0",
+  "main": "main.qsc",
+  "deps": {}
+}
